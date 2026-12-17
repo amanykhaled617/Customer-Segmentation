@@ -82,4 +82,4 @@ This is an educational segmentation model trained on the historical Online Retai
 
 You can explore the interactive Customer Segmentation Dashboard here:
 
-👉 [Open Customer Segmentation Dashboard](https://customer-segmentation-d3cp98f7eqwsxgyuwvuqnf.streamlit.app/)
+👉 [Open Customer Segmentation Dashboard](https://customer-segmentation-wgxzby9rphvgp6qw8rpkhc.streamlit.app/)
