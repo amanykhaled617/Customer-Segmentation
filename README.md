@@ -77,3 +77,9 @@ Do not change the feature order or omit the log transformation.
 ## Important note
 
 This is an educational segmentation model trained on the historical Online Retail dataset. Predictions describe similarity to the clusters learned from that dataset; they are not guarantees about future customer behavior.
+
+## 🚀 Live Dashboard
+
+You can explore the interactive Customer Segmentation Dashboard here:
+
+👉 [Open Customer Segmentation Dashboard](https://customer-segmentation-d3cp98f7eqwsxgyuwvuqnf.streamlit.app/)
